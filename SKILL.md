@@ -1,3 +1,8 @@
+---
+name: lateral-subject-research
+description: Research subjects that name-based search cannot find, by tracing adjacent entities (the work or character depicted, places visited, events attended, makers, and witness vocabulary) across websites and social media, visually verifying photos instead of trusting captions, and honestly reporting what was not found.
+---
+
 # Find Obscure Subjects Through Adjacent Angles
 
 A research skill for AI agents: when searching by the subject's own name
